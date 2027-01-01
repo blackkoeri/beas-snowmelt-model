@@ -1,0 +1,25 @@
+# Data and reports stay out of the repository. Only the plots in docs/ are allowed.
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+*.ipynb
+*.zip
+*.tif
+*.hgt
+*.npy
+*.pkl
+*.parquet
+*.json
+*.png
+*.jpg
+!docs/demo_hydrograph.png
+!docs/results/beas-*.png
+output/
+private/
+data/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
